@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ddn0v82nmfuqu"]
+
+[ext_resource type="Script" uid="uid://c14js8cv8qk7s" path="res://Titlescreen.gd" id="1_4jksv"]
+
+[node name="Titlescreen" type="Control" unique_id=582242189]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_4jksv")
+
+[node name="Background" type="ColorRect" parent="." unique_id=659131517]
+layout_mode = 0
+offset_right = 1165.0
+offset_bottom = 661.0
+color = Color(0.43137255, 0.5529412, 0.34509805, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1118912666]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 193.0
+offset_right = 1151.0
+offset_bottom = 253.0
+theme_override_font_sizes/font_size = 40
+text = "Floriculturist"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartButton" type="Button" parent="." unique_id=1659232584]
+layout_mode = 0
+offset_left = 383.0
+offset_top = 320.0
+offset_right = 779.0
+offset_bottom = 431.0
+theme_override_font_sizes/font_size = 50
+text = "Play"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
